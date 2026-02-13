@@ -1,0 +1,7 @@
+umg.tarea.structure_data_task_1.App -> umg.tarea.structure_data_task_1.App:
+    void <init>() -> <init>
+    void main(java.lang.String[]) -> main
+umg.tarea.structure_data_task_1.ArreglosInvestigacion -> umg.tarea.structure_data_task_1.a:
+    void <init>() -> <init>
+    void main(java.lang.String[]) -> a
+    void lambda$main$0(int) -> a
